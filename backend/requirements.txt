@@ -1,0 +1,21 @@
+# FastAPI
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.18
+
+# Validation
+pydantic>=2.10.0
+pydantic-settings>=2.6.0
+
+# Task Queue
+celery>=5.4.0
+redis>=5.2.0
+
+# Audio Processing
+demucs>=4.0.1
+torch>=2.5.0
+torchaudio>=2.5.0
+
+# Utilities
+python-dotenv>=1.0.0
+aiofiles>=24.1.0
